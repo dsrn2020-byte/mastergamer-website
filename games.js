@@ -1,6 +1,30 @@
 /* Game catalogue: release groups, descriptions, artwork and store links. */
 const MASTERGAMER_GAMES = [
   {
+    "title": "Battle for Elina",
+    "id": "battle-for-elina",
+    "initials": "BE",
+    "accent": "#e5bf76",
+    "category": "Fantasy / Card strategy",
+    "collection": "upcoming",
+    "launchOrder": 1,
+    "featured": false,
+    "badge": "COMING SOON",
+    "summary": "Choose your champion for a fantasy card duel.",
+    "description": "A forest can favour magic over might. Read the terrain, choose the stat to contest and use cards like Blessing or Hex to tip a close duel.",
+    "detailPage": "coming-soon.html#battle-for-elina",
+    "detailLabel": "Game preview",
+    "links": {
+      "appStore": null,
+      "googlePlay": null,
+      "playOnline": null,
+      "trailer": null
+    },
+    "media": {
+      "icon": "assets/games/battle-for-elina/battle-for-elina.webp"
+    }
+  },
+  {
     "title": "Chicken Flapper: Haunted Forest",
     "initials": "CF",
     "accent": "#9b5cff",
@@ -778,8 +802,8 @@ const MASTERGAMER_GAMES = [
     "title": "Jingle Tingle Present Hunt",
     "initials": "JT",
     "accent": "#80e8ba",
-    "summary": "A little Christmas magic. A house full of presents to find.",
-    "description": "Bring the festive fun home with Jingle Tingle Present Hunt, a Christmas present-hunting adventure for families.\n\nFree on iPhone and iPad with no ads or in-app purchases in the Apple launch version. Google Play is not yet available.",
+    "summary": "Hunt for hidden toys and open the Advent calendar from 1 December.",
+    "description": "Search Santa’s house by swiping the screen or use the optional camera to look for presents in your own room.\n\nFree on iPhone and iPad with no ads or in-app purchases in the Apple launch version. Google Play is coming soon.",
     "id": "jingle-tingle-present-hunt",
     "collection": "new",
     "launchOrder": 2,
@@ -797,8 +821,8 @@ const MASTERGAMER_GAMES = [
       "trailer": null
     },
     "media": {
-      "icon": "assets/games/jingle-tingle/jingle-tingle-art.webp",
-      "banner": "assets/games/jingle-tingle/jingle-tingle-art.webp"
+      "icon": "assets/games/jingle-tingle/present-hunt-icon.jpg",
+      "banner": "assets/games/jingle-tingle/present-hunt-icon.jpg"
     }
   },
   {

@@ -1,6 +1,42 @@
 /* Newest announcements appear first; earlier studio news is retained below. */
 const MASTERGAMER_NEWS = [
   {
+    "title": "Count down to Christmas with Jingle Tingle Present Hunt",
+    "date": "2026-11-29",
+    "image": "assets/games/jingle-tingle/present-hunt-icon.jpg",
+    "imageFit": "contain",
+    "category": "Christmas games",
+    "summary": "Hunt for toys in Santa’s house or in your own room. The Advent calendar opens on 1 December. For a different kind of Christmas challenge, try Slap Santa.",
+    "url": "jingle-tingle-christmas.html#jingle-tingle-present-hunt"
+  },
+  {
+    "title": "A first look at Battle for Elina",
+    "date": "2026-11-29",
+    "image": "assets/games/battle-for-elina/battle-for-elina.webp",
+    "imageFit": "contain",
+    "category": "Coming soon",
+    "summary": "Two character cards face off. The terrain can favour one fighter, and a well-timed Blessing or Hex can swing the contest.",
+    "url": "coming-soon.html#battle-for-elina"
+  },
+  {
+    "title": "Block Defender gets a score and a single",
+    "date": "2026-11-27",
+    "image": "assets/games/block-defender/block-defender-icon.webp",
+    "imageFit": "contain",
+    "category": "Game music",
+    "summary": "Listen to Mastergamer’s Block Defender score and watch Borrowed Face perform Hold the Line in the official music video.",
+    "url": "block-defender-news.html#music"
+  },
+  {
+    "title": "What score can you get in TinyFall?",
+    "date": "2026-11-27",
+    "image": "assets/games/tinyfall/tinyfall-icon.webp",
+    "imageFit": "contain",
+    "category": "Studio video",
+    "summary": "Watch the Daily Challenge short, then try clearing a group of matching blocks before the stack reaches the top.",
+    "url": "tinyfall.html#daily-challenge"
+  },
+  {
     "title": "Store availability update: Spell Stack, Wambush and more",
     "date": "2026-11-26",
     "image": "https://play-lh.googleusercontent.com/JotMUCSrVWsRky-h3Jejo2R5hu2TrZjlDZ6WfyqqQuu6XmTGpWu2wJjSuy8H_gbeHeeV58lTiuAXorfkAcrIEdA=s0-br30",
