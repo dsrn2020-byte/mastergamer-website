@@ -6,23 +6,25 @@ const MASTERGAMER_GAMES = [
     "initials": "BE",
     "accent": "#e5bf76",
     "category": "Fantasy / Card strategy",
-    "collection": "upcoming",
-    "launchOrder": 1,
+    "collection": "new",
     "featured": false,
-    "badge": "COMING SOON",
-    "summary": "Choose your champion for a fantasy card duel.",
-    "description": "A forest can favour magic over might. Read the terrain, choose the stat to contest and use cards like Blessing or Hex to tip a close duel.",
-    "detailPage": "coming-soon.html#battle-for-elina",
-    "detailLabel": "Game preview",
+    "badge": "NEW RELEASE",
+    "summary": "Choose a champion and predict how your rival will defend.",
+    "description": "Both players commit their cards in secret. Read the terrain and pick the right strength for the duel. A good prediction earns you the dice roll.\n\nBuild your hand from 50 characters across ten realms, challenge the Realm Ladder or try the Deck of the Day.",
+    "detailPage": "new-releases.html#battle-for-elina",
+    "detailLabel": "Game details",
     "links": {
-      "appStore": null,
+      "appStore": "https://apps.apple.com/au/app/battle-for-elina/id6837568249",
       "googlePlay": null,
       "playOnline": null,
       "trailer": null
     },
     "media": {
       "icon": "assets/games/battle-for-elina/battle-for-elina.webp"
-    }
+    },
+    "platforms": [
+      "iOS"
+    ]
   },
   {
     "title": "Chicken Flapper: Haunted Forest",
@@ -688,11 +690,12 @@ const MASTERGAMER_GAMES = [
     "category": "Arcade / Action / Space Combat",
     "featured": false,
     "platforms": [
+      "iOS",
       "Android"
     ],
-    "badge": "AVAILABLE ON ANDROID",
-    "summary": "Pilot your defender through waves of enemies in a fast-paced arcade space battle.",
-    "description": "Dodge incoming fire, destroy enemy weapons and survive increasingly intense waves of enemy fighters, gunships and massive airborne threats.\n\nAvailable on Google Play.",
+    "badge": "NEW RELEASE",
+    "summary": "Pilot your defender through waves of fighters and gunships to protect your base.",
+    "description": "Dodge incoming fire and take out enemy weapons before the next wave reaches your base. Power-ups help you hold the line against larger ships and bosses.",
     "media": {
       "icon": "assets/games/block-defender/block-defender-icon.webp",
       "banner": "assets/games/block-defender/block-defender-icon.webp",
@@ -702,14 +705,13 @@ const MASTERGAMER_GAMES = [
     "detailPage": "block-defender-news.html",
     "detailLabel": "Explore game",
     "links": {
-      "appStore": null,
+      "appStore": "https://apps.apple.com/au/app/block-defender/id6825195763",
       "googlePlay": "https://play.google.com/store/apps/details?id=com.Block.defender",
       "playOnline": null,
       "trailer": null
     },
     "id": "block-defender",
-    "collection": "new",
-    "subtitle": "Available on Google Play"
+    "collection": "new"
   },
   {
     "title": "Closed Loop",
@@ -719,14 +721,14 @@ const MASTERGAMER_GAMES = [
     "featured": true,
     "collection": "new",
     "platforms": [
+      "iOS",
       "Android"
     ],
     "badge": "NEW RELEASE",
-    "subtitle": "Available on Google Play",
-    "summary": "Find your flow with thoughtful puzzles, daily challenges and a calmer kind of play.",
-    "description": "Settle into a minimalist puzzle experience built around loops, logic and focus.\n\nExplore 100 campaign levels, keep going in endless Play mode, or return for the Daily Challenge. Meditation mode brings calming visuals and ambient sound.\n\nAvailable now on Android. Follow our news for the iOS release.",
+    "summary": "Rotate glowing rings and untangle each puzzle without snagging another loop.",
+    "description": "Work through the campaign one puzzle at a time, or see how far you can go on a single run. The Daily Challenge gives you a fresh puzzle to chase each day.\n\nSwitch to Meditation mode for ambient sound and slowly moving loops.",
     "features": [
-      "100 campaign levels",
+      "200 campaign levels on iPhone and 100 on Android",
       "Endless Play and Daily Challenge",
       "Meditation mode with ambient audio"
     ],
@@ -737,7 +739,7 @@ const MASTERGAMER_GAMES = [
     },
     "detailPage": "closed-loop.html",
     "links": {
-      "appStore": null,
+      "appStore": "https://apps.apple.com/au/app/closed-loop/id6810481560",
       "googlePlay": "https://play.google.com/store/apps/details?id=com.mastergamer.closedloop",
       "playOnline": null,
       "trailer": null
@@ -775,11 +777,11 @@ const MASTERGAMER_GAMES = [
     "initials": "W",
     "accent": "#ffcc70",
     "summary": "Hide your words. Hunt theirs.",
-    "description": "A tactical word battle. Conceal your words, uncover your opponent’s and decide when to risk a full-word guess.\n\nAvailable on the App Store and Google Play.",
+    "description": "Pick a letter to reveal every place it appears in your opponent’s words. Guessing a whole word can swing the match, but a wrong guess costs you.\n\nChallenge a computer rival, pass one device between two players or invite a friend to an online match.",
     "id": "wambush",
     "collection": "new",
     "featured": false,
-    "badge": "AVAILABLE ON iOS + ANDROID",
+    "badge": "NEW RELEASE",
     "platforms": [
       "iOS",
       "Android"
@@ -795,8 +797,7 @@ const MASTERGAMER_GAMES = [
     "media": {
       "icon": "assets/games/wambush/wambush-art.webp",
       "banner": "assets/games/wambush/wambush-art.webp"
-    },
-    "subtitle": "Available on the App Store and Google Play"
+    }
   },
   {
     "title": "Jingle Tingle Present Hunt",
@@ -879,5 +880,43 @@ const MASTERGAMER_GAMES = [
       "icon": "assets/games/watcher-in-the-dark/watcher-in-the-dark-art.webp?v=fb-20261030",
       "banner": "assets/games/watcher-in-the-dark/watcher-in-the-dark-art.webp?v=fb-20261030"
     }
+  },
+  {
+    "title": "Blade Skimmer",
+    "id": "blade-skimmer",
+    "initials": "BS",
+    "accent": "#97d975",
+    "category": "Arcade flight",
+    "collection": "upcoming",
+    "launchOrder": 1,
+    "badge": "COMING SOON",
+    "summary": "Fly low through Forest Run, dodge incoming fire and take on giant bosses.",
+    "description": "Skim the treetops in Forest Run, weave through incoming fire and face giant bosses. Each campaign level has up to three stars to earn.\n\nTake another run in Endless mode and see how far you can push your best score.",
+    "detailPage": "coming-soon.html#blade-skimmer",
+    "detailLabel": "Game preview",
+    "media": {
+      "icon": "assets/games/blade-skimmer/blade-skimmer.webp",
+      "banner": "assets/games/blade-skimmer/blade-skimmer.webp"
+    },
+    "links": {}
+  },
+  {
+    "title": "ScrubJack",
+    "id": "scrubjack",
+    "initials": "SJ",
+    "accent": "#bd91ff",
+    "category": "Sci-fi action",
+    "collection": "upcoming",
+    "launchOrder": 2,
+    "badge": "COMING SOON",
+    "summary": "Start as a garbage robot and take over stronger machines on a reclamation starship.",
+    "description": "Your shift begins as Unit 001, the weakest robot aboard the ScrubJack. Challenge another machine to a Mind Sync duel. Win, and its chassis is yours.\n\nTake your new body to the lift and see what is waiting on the next deck.",
+    "detailPage": "coming-soon.html#scrubjack",
+    "detailLabel": "Game preview",
+    "media": {
+      "icon": "assets/games/scrubjack/scrubjack.webp",
+      "banner": "assets/games/scrubjack/scrubjack.webp"
+    },
+    "links": {}
   }
 ];
