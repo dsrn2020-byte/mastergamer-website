@@ -1,8 +1,8 @@
 (() => {
   "use strict";
 
-  // Set only from the verified Master Gamer website stream. Empty disables collection.
-  const measurementId = "";
+  // Master Gamer Website web stream.
+  const measurementId = "G-QLHJVXHZC4";
   const preferenceKey = "mastergamer.websiteAnalytics.v1";
   const cookiePrefix = "mgweb";
   const disableKey = "ga-disable-" + measurementId;
