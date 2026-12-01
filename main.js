@@ -217,7 +217,11 @@ function renderNewsCards(selector, limit) {
 
 function renderGames() {
   if (!gamesGrid || typeof MASTERGAMER_GAMES === "undefined") return;
-  const latestIds = ["jingle-tingle-present-hunt","spell-stack","wambush","block-defender","rumble-tumble","watcher-in-the-dark","tinyfall","sevens","zombie-block-kill-everything","wing-chun-chicken","closed-loop"];
+  const latestIds = [
+    "closed-loop", "battle-for-elina", "block-defender", "wambush", "jingle-tingle-present-hunt",
+    "spell-stack", "rumble-tumble", "watcher-in-the-dark", "tinyfall", "sevens",
+    "zombie-block-kill-everything", "wing-chun-chicken",
+  ];
   const newGames = MASTERGAMER_GAMES.filter(game => game.collection === "new");
   const newOrder = [...latestIds.map(id => newGames.find(game => game.id === id)).filter(Boolean), ...newGames.filter(game => !latestIds.includes(game.id))];
   const groups = [
