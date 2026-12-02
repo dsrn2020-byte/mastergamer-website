@@ -887,18 +887,20 @@ const MASTERGAMER_GAMES = [
     "initials": "BS",
     "accent": "#97d975",
     "category": "Arcade flight",
-    "collection": "upcoming",
-    "launchOrder": 1,
-    "badge": "COMING SOON",
+    "collection": "new",
+    "platforms": ["iOS"],
+    "badge": "NEW RELEASE",
     "summary": "Fly low through Forest Run, dodge incoming fire and take on giant bosses.",
     "description": "Skim the treetops in Forest Run, weave through incoming fire and face giant bosses. Each campaign level has up to three stars to earn.\n\nTake another run in Endless mode and see how far you can push your best score.",
-    "detailPage": "coming-soon.html#blade-skimmer",
-    "detailLabel": "Game preview",
+    "detailPage": "new-releases.html#blade-skimmer",
+    "detailLabel": "Game details",
     "media": {
       "icon": "assets/games/blade-skimmer/blade-skimmer.webp",
       "banner": "assets/games/blade-skimmer/blade-skimmer.webp"
     },
-    "links": {}
+    "links": {
+      "appStore": "https://apps.apple.com/au/app/blade-skimmer/id6840508124"
+    }
   },
   {
     "title": "ScrubJack",
