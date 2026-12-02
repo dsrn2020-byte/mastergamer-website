@@ -47,11 +47,7 @@
     loaded = true;
     window[disableKey] = false;
     window.dataLayer = window.dataLayer || [];
-    const consent = {ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied"};
-    gtag("consent", "default", {...consent, analytics_storage: "denied"});
-    gtag("consent", "update", {...consent, analytics_storage: "granted"});
-    gtag("js", new Date());
-    gtag("config", measurementId, {
+    gtag("set", {
       send_page_view: false,
       page_location: pageLocation(),
       page_referrer: document.referrer ? new URL(document.referrer).origin : "",
@@ -59,6 +55,12 @@
       allow_google_signals: false, allow_ad_personalization_signals: false,
       ...(debug ? {debug_mode: true} : {})
     });
+    gtag("consent", "default", {
+      analytics_storage: "granted", ad_storage: "denied",
+      ad_user_data: "denied", ad_personalization: "denied"
+    });
+    gtag("js", new Date());
+    gtag("config", measurementId);
     sendEvent("page_view");
     const script = document.createElement("script");
     script.async = true;
