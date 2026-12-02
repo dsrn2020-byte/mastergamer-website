@@ -19,7 +19,7 @@
   }
 
   function gtag() {
-    window.mgAnalytics.push(arguments);
+    window.dataLayer.push(arguments);
   }
 
   function pageLocation() {
@@ -32,34 +32,50 @@
     return page.href;
   }
 
+  function sendEvent(name, params = {}) {
+    gtag("event", name, {
+      send_to: measurementId,
+      page_location: pageLocation(),
+      ...(debug ? {debug_mode: true} : {}),
+      ...params
+    });
+  }
+
   function start() {
     if (loaded || !/^G-[A-Z0-9]+$/.test(measurementId) || (!production && !debug)) return;
     if (preference() !== "allow") return;
     loaded = true;
     window[disableKey] = false;
-    window.mgAnalytics = window.mgAnalytics || [];
+    window.dataLayer = window.dataLayer || [];
     const consent = {ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied"};
     gtag("consent", "default", {...consent, analytics_storage: "denied"});
     gtag("consent", "update", {...consent, analytics_storage: "granted"});
     gtag("js", new Date());
     gtag("config", measurementId, {
+      send_page_view: false,
       page_location: pageLocation(),
       page_referrer: document.referrer ? new URL(document.referrer).origin : "",
       cookie_prefix: cookiePrefix, cookie_domain: "none", cookie_path: "/",
       allow_google_signals: false, allow_ad_personalization_signals: false,
       ...(debug ? {debug_mode: true} : {})
     });
+    sendEvent("page_view");
     const script = document.createElement("script");
     script.async = true;
-    script.src = "https://www.googletagmanager.com/gtag/js?id=" + measurementId + "&l=mgAnalytics";
+    script.src = "https://www.googletagmanager.com/gtag/js?id=" + measurementId;
     document.head.append(script);
   }
 
   function stop() {
     window[disableKey] = true;
-    for (const cookie of document.cookie.split(";")) {
-      const name = cookie.split("=")[0].trim();
-      if (name.startsWith(cookiePrefix + "_")) document.cookie = name + "=; Max-Age=0; Path=/; SameSite=Lax";
+    const names = document.cookie.split(";").map(cookie => cookie.split("=")[0].trim());
+    const streamCookie = "_ga_" + measurementId.slice(2);
+    const legacyCookies = names.includes(streamCookie) ? ["_ga", streamCookie] : [];
+    const domains = ["", "; Domain=" + location.hostname];
+    if (production) domains.push("; Domain=mastergamer.com.au");
+    for (const name of names) {
+      if (!name.startsWith(cookiePrefix + "_") && !legacyCookies.includes(name)) continue;
+      for (const domain of domains) document.cookie = name + "=; Max-Age=0; Path=/" + domain;
     }
     // Unload Google's event listeners and timers after first disabling its destination.
     if (loaded) location.reload();
@@ -85,7 +101,7 @@
     } else {
       return;
     }
-    gtag("event", "store_click", {send_to: measurementId, store, link_domain: url.hostname, link_url: listing});
+    sendEvent("store_click", {store, link_domain: url.hostname, link_url: listing});
   }
 
   const footer = document.querySelector(".footer-links");
