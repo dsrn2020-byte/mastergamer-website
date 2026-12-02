@@ -1,6 +1,24 @@
 /* Newest announcements appear first; earlier studio news is retained below. */
 const MASTERGAMER_NEWS = [
   {
+    "title": "Four games to play now",
+    "date": "2026-12-01",
+    "image": "assets/games/battle-for-elina/battle-for-elina.webp",
+    "imageFit": "contain",
+    "category": "New releases",
+    "summary": "Untangle neon rings in Closed Loop, duel in Battle for Elina, hold the line in Block Defender or hunt for hidden words in Wambush.",
+    "url": "new-releases.html"
+  },
+  {
+    "title": "A first look at Blade Skimmer and ScrubJack",
+    "date": "2026-12-01",
+    "image": "assets/games/blade-skimmer/blade-skimmer.webp",
+    "imageFit": "contain",
+    "category": "Coming soon",
+    "summary": "Chase a three-star flight through Forest Run, then meet Unit 001, the garbage robot with its eye on a better chassis.",
+    "url": "coming-soon.html"
+  },
+  {
     "title": "Count down to Christmas with Jingle Tingle Present Hunt",
     "date": "2026-11-29",
     "image": "assets/games/jingle-tingle/present-hunt-icon.jpg",
@@ -16,7 +34,7 @@ const MASTERGAMER_NEWS = [
     "imageFit": "contain",
     "category": "Coming soon",
     "summary": "Two character cards face off. The terrain can favour one fighter, and a well-timed Blessing or Hex can swing the contest.",
-    "url": "coming-soon.html#battle-for-elina"
+    "url": "new-releases.html#battle-for-elina"
   },
   {
     "title": "Block Defender gets a score and a single",
