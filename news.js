@@ -1,6 +1,14 @@
 /* Newest announcements appear first; earlier studio news is retained below. */
 const MASTERGAMER_NEWS = [
   {
+    "title": "Captain Chicken takes aim on iPhone and iPad",
+    "date": "2026-12-03",
+    "image": "assets/games/chicken-blast/chicken-blast-icon.webp",
+    "category": "New releases",
+    "summary": "Time your cannon shots and collect golden eggs in Chicken Pop Blast’s 15 pirate levels.",
+    "url": "new-releases.html#chicken-pop-blast"
+  },
+  {
     "title": "Four games to play now",
     "date": "2026-12-01",
     "image": "assets/games/battle-for-elina/battle-for-elina.webp",

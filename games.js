@@ -298,10 +298,11 @@ const MASTERGAMER_GAMES = [
     "initials": "CB",
     "accent": "#ffb84f",
     "platforms": [
+      "iOS",
       "Android"
     ],
-    "summary": "Blast your chicken from a cannon and escape mischievous monkeys.",
-    "description": "Blast your chicken from a cannon and escape an army of mischievous monkeys in this fast-paced arcade adventure.\n\nCollect power-ups, dodge obstacles, and fly as far as possible while chasing high scores and leaderboard glory.\n\nSimple controls, colourful visuals, and endless gameplay make Chicken Blast easy to pick up and hard to put down.",
+    "summary": "Play Chicken Pop Blast on iOS or Chicken Blast on Android.",
+    "description": "On iOS, time your cannon shots through 15 pirate levels to reach the treasure chest. On Android, blast your chicken from a cannon and escape an army of mischievous monkeys in this fast-paced arcade adventure.\n\nCollect power-ups, dodge obstacles, and fly as far as possible while chasing high scores and leaderboard glory.\n\nSimple controls, colourful visuals, and endless gameplay make Chicken Blast easy to pick up and hard to put down.",
     "media": {
       "icon": "assets/games/chicken-blast/chicken-blast-icon.webp",
       "banner": "assets/games/chicken-blast/chicken-blast-banner.webp",
@@ -317,7 +318,7 @@ const MASTERGAMER_GAMES = [
     },
     "detailPage": "chicken-blast.html",
     "links": {
-      "appStore": null,
+      "appStore": "https://apps.apple.com/au/app/chicken-pop-blast/id6822524258",
       "googlePlay": "https://play.google.com/store/apps/details?id=com.chkblast",
       "playOnline": null,
       "trailer": null
@@ -888,7 +889,7 @@ const MASTERGAMER_GAMES = [
     "accent": "#97d975",
     "category": "Arcade flight",
     "collection": "new",
-    "platforms": ["iOS"],
+    "platforms": ["iOS", "Android"],
     "badge": "NEW RELEASE",
     "summary": "Fly low through Forest Run, dodge incoming fire and take on giant bosses.",
     "description": "Skim the treetops in Forest Run, weave through incoming fire and face giant bosses. Each campaign level has up to three stars to earn.\n\nTake another run in Endless mode and see how far you can push your best score.",
@@ -899,7 +900,8 @@ const MASTERGAMER_GAMES = [
       "banner": "assets/games/blade-skimmer/blade-skimmer.webp"
     },
     "links": {
-      "appStore": "https://apps.apple.com/au/app/blade-skimmer/id6840508124"
+      "appStore": "https://apps.apple.com/au/app/blade-skimmer/id6840508124",
+      "googlePlay": "https://play.google.com/store/apps/details?id=com.blade.skimmer&gl=AU"
     }
   },
   {
