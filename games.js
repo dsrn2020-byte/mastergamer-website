@@ -15,7 +15,7 @@ const MASTERGAMER_GAMES = [
     "detailLabel": "Game details",
     "links": {
       "appStore": "https://apps.apple.com/au/app/battle-for-elina/id6837568249",
-      "googlePlay": null,
+      "googlePlay": "https://play.google.com/store/apps/details?id=au.com.mastergamer.battleforelina&gl=AU",
       "playOnline": null,
       "trailer": null
     },
@@ -23,7 +23,8 @@ const MASTERGAMER_GAMES = [
       "icon": "assets/games/battle-for-elina/battle-for-elina.webp"
     },
     "platforms": [
-      "iOS"
+      "iOS",
+      "Android"
     ]
   },
   {
@@ -805,7 +806,7 @@ const MASTERGAMER_GAMES = [
     "initials": "JT",
     "accent": "#80e8ba",
     "summary": "Hunt for hidden toys and open the Advent calendar from 1 December.",
-    "description": "Search Santa’s house by swiping the screen or use the optional camera to look for presents in your own room.\n\nFree on iPhone and iPad with no ads or in-app purchases in the Apple launch version. Google Play is coming soon.",
+    "description": "Search Santa’s house by swiping the screen or use the optional camera to look for presents in your own room.\n\nFree to download on iPhone and iPad; the only paid option is Remove Ads. Google Play is coming soon.",
     "id": "jingle-tingle-present-hunt",
     "collection": "new",
     "launchOrder": 2,
