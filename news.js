@@ -1,9 +1,18 @@
 /* Newest announcements appear first; earlier studio news is retained below. */
 const MASTERGAMER_NEWS = [
   {
+    "title": "Blade Skimmer on iPhone, iPad and Android",
+    "date": "2026-12-06",
+    "image": "assets/games/blade-skimmer/blade-skimmer.webp",
+    "imageFit": "contain",
+    "category": "Arcade flight",
+    "summary": "Fly six worlds for free. Clear the first level to unlock Endless mode, where a boss is waiting every fifth zone.",
+    "url": "new-releases.html#blade-skimmer"
+  },
+  {
     "title": "Captain Chicken takes aim on iPhone and iPad",
     "date": "2026-12-03",
-    "image": "assets/games/chicken-blast/chicken-blast-icon.webp",
+    "image": "assets/games/chicken-pop-blast/chicken-pop-blast.webp",
     "category": "New releases",
     "summary": "Time your cannon shots and collect golden eggs in Chicken Pop Blast’s 15 pirate levels.",
     "url": "new-releases.html#chicken-pop-blast"
