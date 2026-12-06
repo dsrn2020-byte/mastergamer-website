@@ -218,7 +218,8 @@ function renderNewsCards(selector, limit) {
 function renderGames() {
   if (!gamesGrid || typeof MASTERGAMER_GAMES === "undefined") return;
   const latestIds = [
-    "closed-loop", "battle-for-elina", "block-defender", "wambush", "jingle-tingle-present-hunt",
+    "chicken-pop-blast", "blade-skimmer", "closed-loop", "battle-for-elina",
+    "block-defender", "wambush", "jingle-tingle-present-hunt",
     "spell-stack", "rumble-tumble", "watcher-in-the-dark", "tinyfall", "sevens",
     "zombie-block-kill-everything", "wing-chun-chicken",
   ];
