@@ -319,7 +319,7 @@ const MASTERGAMER_GAMES = [
     "detailPage": "chicken-blast.html",
     "links": {
       "appStore": null,
-      "googlePlay": "https://play.google.com/store/apps/details?id=com.chkblast",
+      "googlePlay": "https://play.google.com/store/apps/details?id=com.chkblast&gl=AU",
       "playOnline": null,
       "trailer": null
     },
@@ -336,14 +336,16 @@ const MASTERGAMER_GAMES = [
     "collection": "new",
     "badge": "NEW RELEASE",
     "platforms": [
-      "iOS"
+      "iOS",
+      "Android"
     ],
-    "summary": "Launch Captain Chicken between swinging cannons in search of pirate treasure.",
-    "description": "Wait for the next cannon to line up, then fire. Collect golden eggs along the way and land Captain Chicken in the treasure chest to finish each of the 15 pirate levels.",
+    "summary": "Launch Captain Chicken between pirate cannons on iOS. Find Chicken Blast on Android.",
+    "description": "On iPhone and iPad, time each cannon shot to collect golden eggs across 15 pirate levels. On Android, launch your chicken past obstacles and collect power-ups to escape the monkeys.",
     "detailPage": "chicken-blast.html#chicken-pop-blast",
     "detailLabel": "Game details",
     "links": {
-      "appStore": "https://apps.apple.com/au/app/chicken-pop-blast/id6822524258"
+      "appStore": "https://apps.apple.com/au/app/chicken-pop-blast/id6822524258",
+      "googlePlay": "https://play.google.com/store/apps/details?id=com.chkblast&gl=AU"
     },
     "media": {
       "icon": "assets/games/chicken-pop-blast/chicken-pop-blast.webp"
