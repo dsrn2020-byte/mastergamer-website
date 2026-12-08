@@ -15,7 +15,7 @@ const MASTERGAMER_GAMES = [
     "detailLabel": "Game details",
     "links": {
       "appStore": "https://apps.apple.com/au/app/battle-for-elina/id6837568249",
-      "googlePlay": null,
+      "googlePlay": "https://play.google.com/store/apps/details?id=au.com.mastergamer.battleforelina&gl=AU",
       "playOnline": null,
       "trailer": null
     },
@@ -23,7 +23,8 @@ const MASTERGAMER_GAMES = [
       "icon": "assets/games/battle-for-elina/battle-for-elina.webp"
     },
     "platforms": [
-      "iOS"
+      "iOS",
+      "Android"
     ]
   },
   {
@@ -300,8 +301,8 @@ const MASTERGAMER_GAMES = [
     "platforms": [
       "Android"
     ],
-    "summary": "Blast your chicken from a cannon and escape mischievous monkeys.",
-    "description": "Blast your chicken from a cannon and escape an army of mischievous monkeys in this fast-paced arcade adventure.\n\nCollect power-ups, dodge obstacles, and fly as far as possible while chasing high scores and leaderboard glory.\n\nSimple controls, colourful visuals, and endless gameplay make Chicken Blast easy to pick up and hard to put down.",
+    "summary": "Launch your chicken from a cannon and escape the monkeys.",
+    "description": "Blast your chicken from a cannon and escape an army of mischievous monkeys. Collect power-ups, dodge obstacles and see how far you can fly.",
     "media": {
       "icon": "assets/games/chicken-blast/chicken-blast-icon.webp",
       "banner": "assets/games/chicken-blast/chicken-blast-banner.webp",
@@ -318,13 +319,37 @@ const MASTERGAMER_GAMES = [
     "detailPage": "chicken-blast.html",
     "links": {
       "appStore": null,
-      "googlePlay": "https://play.google.com/store/apps/details?id=com.chkblast",
+      "googlePlay": "https://play.google.com/store/apps/details?id=com.chkblast&gl=AU",
       "playOnline": null,
       "trailer": null
     },
     "id": "chicken-blast",
     "collection": "legacy",
     "badge": "UPDATED CLASSIC"
+  },
+  {
+    "title": "Chicken Pop Blast",
+    "id": "chicken-pop-blast",
+    "initials": "CP",
+    "accent": "#ffb84f",
+    "category": "Arcade",
+    "collection": "new",
+    "badge": "NEW RELEASE",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "summary": "Launch Captain Chicken between pirate cannons on iOS. Find Chicken Blast on Android.",
+    "description": "On iPhone and iPad, time each cannon shot to collect golden eggs across 15 pirate levels. On Android, launch your chicken past obstacles and collect power-ups to escape the monkeys.",
+    "detailPage": "chicken-blast.html#chicken-pop-blast",
+    "detailLabel": "Game details",
+    "links": {
+      "appStore": "https://apps.apple.com/au/app/chicken-pop-blast/id6822524258",
+      "googlePlay": "https://play.google.com/store/apps/details?id=com.chkblast&gl=AU"
+    },
+    "media": {
+      "icon": "assets/games/chicken-pop-blast/chicken-pop-blast.webp"
+    }
   },
   {
     "title": "Pass Me",
@@ -726,7 +751,7 @@ const MASTERGAMER_GAMES = [
     ],
     "badge": "NEW RELEASE",
     "summary": "Rotate glowing rings and untangle each puzzle without snagging another loop.",
-    "description": "Work through the campaign one puzzle at a time, or see how far you can go on a single run. The Daily Challenge gives you a fresh puzzle to chase each day.\n\nSwitch to Meditation mode for ambient sound and slowly moving loops.",
+    "description": "Closed Loop is free to download on iPhone. Turn the glowing rings to separate them, or chase a personal best in the Daily Challenge.\n\nSwitch to Meditation mode for ambient sound and slowly moving loops.",
     "features": [
       "200 campaign levels on iPhone and 100 on Android",
       "Endless Play and Daily Challenge",
@@ -803,8 +828,8 @@ const MASTERGAMER_GAMES = [
     "title": "Jingle Tingle Present Hunt",
     "initials": "JT",
     "accent": "#80e8ba",
-    "summary": "Hunt for hidden toys and open the Advent calendar from 1 December.",
-    "description": "Search Santa’s house by swiping the screen or use the optional camera to look for presents in your own room.\n\nFree on iPhone and iPad with no ads or in-app purchases in the Apple launch version. Google Play is coming soon.",
+    "summary": "Search for hidden toys and open today’s Advent surprise.",
+    "description": "Swipe through Santa’s house or use the optional camera to hunt in your own room. Collect toys before time runs out and earn a Santa’s Helper certificate.\n\nFree on iPhone and iPad. Grown-ups can choose Remove Ads in the More menu to turn off ads and keep the extra 20 seconds per round.",
     "id": "jingle-tingle-present-hunt",
     "collection": "new",
     "launchOrder": 2,
@@ -888,10 +913,10 @@ const MASTERGAMER_GAMES = [
     "accent": "#97d975",
     "category": "Arcade flight",
     "collection": "new",
-    "platforms": ["iOS"],
+    "platforms": ["iOS", "Android"],
     "badge": "NEW RELEASE",
     "summary": "Fly low through Forest Run, dodge incoming fire and take on giant bosses.",
-    "description": "Skim the treetops in Forest Run, weave through incoming fire and face giant bosses. Each campaign level has up to three stars to earn.\n\nTake another run in Endless mode and see how far you can push your best score.",
+    "description": "Drag to steer over the treetops, hold to fire and double-tap to jump. The first 60 levels span six worlds and are free to play.\n\nBeat the first level to unlock Endless mode. A boss appears every fifth zone. The optional Full Game purchase brings the campaign to 110 levels and removes ads.",
     "detailPage": "new-releases.html#blade-skimmer",
     "detailLabel": "Game details",
     "media": {
@@ -899,7 +924,8 @@ const MASTERGAMER_GAMES = [
       "banner": "assets/games/blade-skimmer/blade-skimmer.webp"
     },
     "links": {
-      "appStore": "https://apps.apple.com/au/app/blade-skimmer/id6840508124"
+      "appStore": "https://apps.apple.com/au/app/blade-skimmer/id6840508124",
+      "googlePlay": "https://play.google.com/store/apps/details?id=com.blade.skimmer&gl=AU"
     }
   },
   {
@@ -911,8 +937,8 @@ const MASTERGAMER_GAMES = [
     "collection": "upcoming",
     "launchOrder": 2,
     "badge": "COMING SOON",
-    "summary": "Start as a garbage robot and take over stronger machines on a reclamation starship.",
-    "description": "Your shift begins as Unit 001, the weakest robot aboard the ScrubJack. Challenge another machine to a Mind Sync duel. Win, and its chassis is yours.\n\nTake your new body to the lift and see what is waiting on the next deck.",
+    "summary": "Take over stronger robots as Mote, a garbage robot aboard a 20-deck starship.",
+    "description": "You start as Mote, the little Unit 001 garbage robot on a 20-deck reclamation ship. Win a Mind Sync duel to take over another robot and use its weapon.\n\nWatch your new chassis. When it flashes, you can reach a recharge pad or take over a fresh host. Run out of power and you’re back in Mote’s body.",
     "detailPage": "coming-soon.html#scrubjack",
     "detailLabel": "Game preview",
     "media": {
