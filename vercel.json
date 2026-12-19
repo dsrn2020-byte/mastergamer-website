@@ -29,6 +29,10 @@
     {
       "source": "/cookie-policy",
       "destination": "/cookies.html"
+    },
+    {
+      "source": "/casthatch",
+      "destination": "/casthatch/index.html"
     }
   ]
 }
