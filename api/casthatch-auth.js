@@ -1,6 +1,6 @@
 'use strict';
 const crypto=require('node:crypto');
-const origin='https://www.mastergamer.com.au', redirect=origin+'/api/casthatch-auth', home=origin+'/casthatch/';
+const origin='https://www.mastergamer.com.au', redirect=origin+'/api/casthatch-auth', home=origin+'/casthatch';
 const stateCookie='__Host-casthatch_state', sessionCookie='__Host-casthatch_session';
 const rnd=()=>crypto.randomBytes(32).toString('base64url');
 function config(){try{const c=JSON.parse(process.env.CASTHATCH_AUTH_CONFIG||'{}');if(typeof c.client_id==='string'&&typeof c.client_secret==='string'&&typeof c.session_key==='string'&&Buffer.from(c.session_key,'base64').length===32&&Array.isArray(c.pilot_emails)&&c.pilot_emails.length)return c}catch{}return null}
