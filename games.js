@@ -829,20 +829,21 @@ const MASTERGAMER_GAMES = [
     "initials": "JT",
     "accent": "#80e8ba",
     "summary": "Search for hidden toys and open today’s Advent surprise.",
-    "description": "Swipe through Santa’s house or use the optional camera to hunt in your own room. Collect toys before time runs out and earn a Santa’s Helper certificate.\n\nFree on iPhone and iPad. Grown-ups can choose Remove Ads in the More menu to turn off ads and keep the extra 20 seconds per round.",
+    "description": "Swipe through Santa’s house or use the optional camera to hunt in your own room. Collect toys before time runs out and earn a Santa’s Helper certificate.\n\nFree on iPhone, iPad and Android. On iPhone and iPad, grown-ups can choose Remove Ads in the More menu to turn off ads and keep the extra 20 seconds per round.",
     "id": "jingle-tingle-present-hunt",
     "collection": "new",
     "launchOrder": 2,
     "featured": false,
-    "badge": "AVAILABLE ON iOS",
+    "badge": "AVAILABLE NOW",
     "platforms": [
-      "iOS"
+      "iOS",
+      "Android"
     ],
     "detailPage": "jingle-tingle-christmas.html#jingle-tingle-present-hunt",
     "detailLabel": "Game details",
     "links": {
       "appStore": "https://apps.apple.com/au/app/jingle-tingle-present-hunt/id6824752871",
-      "googlePlay": null,
+      "googlePlay": "https://play.google.com/store/apps/details?id=com.mastergamer.jingletingle",
       "playOnline": null,
       "trailer": null
     },
