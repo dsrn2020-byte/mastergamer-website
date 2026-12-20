@@ -1,6 +1,33 @@
 /* Game catalogue: release groups, descriptions, artwork and store links. */
 const MASTERGAMER_GAMES = [
   {
+    "title": "Don’t Leave Me",
+    "id": "dont-leave-me",
+    "initials": "DL",
+    "accent": "#a7b9e4",
+    "category": "Horror / Survival",
+    "collection": "new",
+    "featured": false,
+    "badge": "NEW RELEASE",
+    "summary": "Hold the house and survive the night.",
+    "description": "A crash leaves your partner trapped. Cross the woods, hold the house through the night, and decide who gets the last first aid kit.",
+    "detailPage": "new-releases.html#dont-leave-me",
+    "detailLabel": "Game details",
+    "links": {
+      "appStore": "https://apps.apple.com/au/app/dont-leave-me/id6843953603",
+      "googlePlay": "https://play.google.com/store/apps/details?id=au.com.mastergamer.dontleaveme&gl=AU",
+      "playOnline": null,
+      "trailer": null
+    },
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "media": {
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZ17siOtRoCPEmqTd1E_hy9bFcMEGNJtkn592mmGvvcEtL5XWAdcYDod7gS34v8PLtwbZkt_2-ffXAzTTosOum1GXzcQHU=w240-h480-rw"
+    }
+  },
+  {
     "title": "Battle for Elina",
     "id": "battle-for-elina",
     "initials": "BE",
