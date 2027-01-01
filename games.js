@@ -941,7 +941,10 @@ const MASTERGAMER_GAMES = [
     "accent": "#97d975",
     "category": "Arcade flight",
     "collection": "new",
-    "platforms": ["iOS", "Android"],
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
     "badge": "NEW RELEASE",
     "summary": "Fly low through Forest Run, dodge incoming fire and take on giant bosses.",
     "description": "Drag to steer over the treetops, hold to fire and double-tap to jump. The first 60 levels span six worlds and are free to play.\n\nBeat the first level to unlock Endless mode. A boss appears every fifth zone. The optional Full Game purchase brings the campaign to 110 levels and removes ads.",
@@ -962,17 +965,24 @@ const MASTERGAMER_GAMES = [
     "initials": "SJ",
     "accent": "#bd91ff",
     "category": "Sci-fi action",
-    "collection": "upcoming",
-    "launchOrder": 2,
-    "badge": "COMING SOON",
+    "collection": "new",
+    "badge": "NEW RELEASE",
     "summary": "Take over stronger robots as Mote, a garbage robot aboard a 20-deck starship.",
     "description": "You start as Mote, the little Unit 001 garbage robot on a 20-deck reclamation ship. Win a Mind Sync duel to take over another robot and use its weapon.\n\nWatch your new chassis. When it flashes, you can reach a recharge pad or take over a fresh host. Run out of power and you’re back in Mote’s body.",
-    "detailPage": "coming-soon.html#scrubjack",
-    "detailLabel": "Game preview",
     "media": {
       "icon": "assets/games/scrubjack/scrubjack.webp",
       "banner": "assets/games/scrubjack/scrubjack.webp"
     },
-    "links": {}
+    "links": {
+      "appStore": "https://apps.apple.com/au/app/scrubjack/id6841286724",
+      "googlePlay": "https://play.google.com/store/apps/details?id=com.scrub.jack"
+    },
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "detailPage": "new-releases.html#scrubjack",
+    "detailLabel": "Game details"
   }
 ];
+

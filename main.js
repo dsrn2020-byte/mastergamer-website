@@ -218,10 +218,10 @@ function renderNewsCards(selector, limit) {
 function renderGames() {
   if (!gamesGrid || typeof MASTERGAMER_GAMES === "undefined") return;
   const latestIds = [
-    "chicken-pop-blast", "blade-skimmer", "closed-loop", "battle-for-elina",
-    "block-defender", "wambush", "jingle-tingle-present-hunt",
-    "spell-stack", "rumble-tumble", "watcher-in-the-dark", "tinyfall", "sevens",
-    "zombie-block-kill-everything", "wing-chun-chicken",
+    "battle-for-elina", "blade-skimmer", "rumble-tumble", "scrubjack", "wambush",
+    "chicken-pop-blast", "closed-loop", "block-defender", "spell-stack",
+    "watcher-in-the-dark", "tinyfall", "sevens", "zombie-block-kill-everything",
+    "wing-chun-chicken", "jingle-tingle-present-hunt",
   ];
   const newGames = MASTERGAMER_GAMES.filter(game => game.collection === "new");
   const newOrder = [...latestIds.map(id => newGames.find(game => game.id === id)).filter(Boolean), ...newGames.filter(game => !latestIds.includes(game.id))];
@@ -469,3 +469,4 @@ resizeCanvas();
 drawArcadeGrid();
 
 window.addEventListener("resize", resizeCanvas);
+
