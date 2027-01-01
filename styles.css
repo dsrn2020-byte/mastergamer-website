@@ -2129,3 +2129,49 @@ a.stat:hover strong, a.stat:focus-visible strong { text-decoration: underline; }
 }
 .analytics-panel a, .analytics-settings { color: #bdeef7; text-decoration: underline; }
 .analytics-settings { border: 0; background: transparent; font: inherit; cursor: pointer; }
+
+
+/* January homepage — scoped to the five featured releases. */
+.january-hero { padding-top: clamp(1.2rem, 4vw, 3.2rem); }
+.january-lead { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(1.5rem,4vw,3.2rem); align-items:center; background:radial-gradient(ellipse at 78% 45%,rgba(177,119,53,.13),transparent 65%),linear-gradient(125deg,#101a32,#0b1020); border:1px solid rgba(229,191,118,.33); border-radius:20px; padding:clamp(1.25rem,4vw,3.25rem); box-shadow: 0 18px 55px rgba(0,0,0,.28); overflow:hidden; }
+.january-copy { min-width:0; }
+.january-copy .eyebrow { color:#e5bf76; font-size:.82rem; }
+.january-copy h1 { font-size:clamp(2.65rem,5.5vw,5.35rem); line-height:1.04; margin:.55rem 0 1rem; color:#fff6e3; letter-spacing:-.03em; text-shadow:0 0 28px rgba(229,191,118,.21); }
+.january-tagline { font-size:clamp(1.12rem,2vw,1.45rem); line-height:1.45; font-weight:700; margin:0 0 .8rem; }
+.january-description { color:var(--muted); font-size:1rem; line-height:1.7; margin:0 0 1.4rem; }
+.january-copy .hero-actions { gap:.65rem; }
+.january-copy .hero-actions .button { min-width:140px; align-items:center; }
+.january-details { display:inline-flex; align-items:center; min-height:44px; margin-top:.4rem; color:#bdeef7; text-decoration:underline; text-underline-offset:4px; font-size:.93rem; }
+.january-hero-art { min-width:0; display:grid; place-items:center; }
+.january-hero-art img { display:block; width:100%; height:auto; max-height:445px; object-fit:contain; border-radius:13px; filter:drop-shadow(0 15px 18px rgba(0,0,0,.48)); }
+.january-selection { margin-top:2.35rem; scroll-margin-top:100px; }
+.january-heading { display:flex; flex-wrap:wrap; gap:.5rem 1rem; align-items:center; justify-content:space-between; margin-bottom:1rem; }
+.january-heading h2 { font-size:clamp(1.35rem,3vw,2rem); line-height:1.2; margin:0; }
+.january-heading>a { color:#bdeef7; font-weight:600; min-height:44px; display:flex; align-items:center; font-size:.92rem; }
+.january-heading>a:hover { text-decoration:underline; }
+.january-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1rem; }
+.january-card { display:flex; min-width:0; flex-direction:column; overflow:hidden; border-radius:13px; border:1px solid var(--line); background:linear-gradient(145deg,#16233a,#0b1125); }
+.january-card-art { display:block; width:100%; height:auto; aspect-ratio:16 / 10; object-fit:contain; background:#090e1b; padding:.45rem; }
+.january-card-copy { display:flex; flex-direction:column; flex:1; padding:1rem; border-top:2px solid var(--game-accent); }
+.january-category { color:var(--game-accent); font-size:.82rem; font-weight:700; margin:0 0 .35rem; }
+.january-card h3 { font-size:1.05rem; line-height:1.3; margin:0 0 .55rem; }
+.january-summary { font-size:.94rem; line-height:1.5; color:var(--muted); margin:0 0 1rem; }
+.january-store-links { display:flex; flex-wrap:wrap; gap:.4rem; margin-top:auto; }
+.january-store-links .button { align-items:center; flex:1; white-space:nowrap; min-width:0; padding:.55rem .55rem; font-size:.86rem; min-height:44px; }
+@media(max-width:900px){.january-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){
+ .january-lead{grid-template-columns:1fr;gap:1rem;padding:1.2rem}
+ .january-copy h1{font-size:clamp(2.45rem,9vw,3.45rem)}
+ .january-hero-art{grid-row:1}
+ .january-hero-art img{max-height:255px;width:100%}
+ .january-copy .hero-actions .button{flex:1;min-width:0;padding:.65rem .65rem}
+ .january-grid{grid-template-columns:1fr;gap:.8rem}
+ .january-card{display:grid;grid-template-columns:minmax(95px,34%) minmax(0,1fr)}
+ .january-card-art{height:100%;aspect-ratio:auto;object-fit:contain;padding:.4rem}
+ .january-card-copy{padding:.8rem;border-top:0;border-left:2px solid var(--game-accent)}
+ .january-card h3{font-size:1rem}
+ .january-summary{font-size:.9rem;margin-bottom:.65rem}
+ .january-store-links .button{font-size:.82rem;padding:.45rem .3rem}
+}
+@media(max-width:350px){.january-card{grid-template-columns:1fr}.january-card-art{height:auto;aspect-ratio:16/9}.january-card-copy{border-left:0;border-top:2px solid var(--game-accent)}}
+
